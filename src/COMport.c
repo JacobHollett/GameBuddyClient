@@ -17,7 +17,7 @@ HANDLE init_port(){
     char com[] = "\\\\.\\COM";
     char temp[10];
     // Enumerating to find correct COM port
-    for(int i = 0; i <= 50; i++){
+    for(int i = 0; i <= 99; i++){
         char num[3] = "0";
         if(i > 9){
             num[0] = i/10+'0';
